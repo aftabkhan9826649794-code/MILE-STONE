@@ -1,0 +1,12 @@
+/video-studio-complete.zip
+/video-studio-vfx-cinematic.zip
+/voice-cloning-studio.7z
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite3
+*.key
+*.pem
+*.p12
+*.pfx
